@@ -1,20 +1,4 @@
-Hi, I'm Suraj Bharadwaj 👋
-
-AI/ML Data Scientist — I turn messy, multi-source data into reliable ML systems and GenAI workflows that actually ship.
-
-Currently: AI/ML Data Scientist @ Blue Horse Digital · M.S. Data Analytics Engineering @ George Mason University (GPA 3.7/4.0)
-
-Portfolio: surajbharadwaj1.github.io/portfolio.github.io
-
-LinkedIn: linkedin.com/in/surajbharadwajmandavavenkata
-
-What I Build
-LLM & RAG — GPT-4 powered retrieval systems, document ingestion pipelines, vector search with FAISS and ChromaDB
-ML Models — Demand forecasting, anomaly detection, classification and clustering across 1M+ record datasets
-ETL Pipelines — End-to-end data collection, cleaning, validation and orchestration using Python, SQL and Airflow
-Dashboards — Stakeholder-facing Power BI and Streamlit apps that replace ad-hoc reporting
-Stack
-
-Python · SQL · LangChain · FAISS · XGBoost · PyTorch · AWS · Snowflake · Airflow · Power BI · FastAPI · Docker · MLflow
-
-Open to AI/ML, Data Science, and Data Engineering roles.
+<h1>Hi, I'm Suraj Bharadwaj 👋</h1> <p><strong>AI/ML Data Scientist</strong> — I turn messy, multi-source data into reliable ML systems and GenAI workflows that actually ship.</p> <p>Currently: AI/ML Data Scientist @ <strong>Blue Horse Digital</strong> &nbsp;·&nbsp; M.S. Data Analytics Engineering @ <strong>George Mason University</strong> (GPA 3.7/4.0)</p> <p> <strong>Portfolio:</strong> <a href="https://surajbharadwaj1.github.io/portfolio.github.io/">surajbharadwaj1.github.io/portfolio.github.io</a><br/> <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/surajbharadwajmandavavenkata">linkedin.com/in/surajbharadwajmandavavenkata</a> </p>
+<h2>What I Build</h2> <ul> <li><strong>LLM & RAG</strong> — GPT-4 powered retrieval systems, document ingestion pipelines, vector search with FAISS and ChromaDB</li> <li><strong>ML Models</strong> — Demand forecasting, anomaly detection, classification and clustering across 1M+ record datasets</li> <li><strong>ETL Pipelines</strong> — End-to-end data collection, cleaning, validation and orchestration using Python, SQL and Airflow</li> <li><strong>Dashboards</strong> — Stakeholder-facing Power BI and Streamlit apps that replace ad-hoc reporting</li> </ul>
+<h2>Stack</h2> <p><code>Python</code> · <code>SQL</code> · <code>LangChain</code> · <code>FAISS</code> · <code>XGBoost</code> · <code>PyTorch</code> · <code>AWS</code> · <code>Snowflake</code> · <code>Airflow</code> · <code>Power BI</code> · <code>FastAPI</code> · <code>Docker</code> · <code>MLflow</code></p>
+<p>Open to <strong>AI/ML</strong>, <strong>Data Science</strong>, and <strong>Data Engineering</strong> roles.</p>

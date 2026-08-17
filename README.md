@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Suraj Bharadwaj
 
-<!--
-**surajbharadwaj1/surajbharadwaj1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Data Scientist — I turn messy, multi-source data into reliable ML systems and GenAI workflows that actually ship.
 
-Here are some ideas to get you started:
+Currently: AI/ML Data Scientist @ Blue Horse Digital · M.S. Data Analytics Engineering @ George Mason University (GPA 3.7/4.0)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Portfolio: surajbharadwaj1.github.io/portfolio.github.io LinkedIn: linkedin.com/in/surajbharadwajmandavavenkata
+
+What I build
+LLM & RAG — GPT-4 powered retrieval systems, document ingestion pipelines, vector search with FAISS and ChromaDB
+ML Models — Demand forecasting, anomaly detection, classification and clustering across 1M+ record datasets
+ETL Pipelines — End-to-end data collection, cleaning, validation and orchestration using Python, SQL and Airflow
+Dashboards — Stakeholder-facing Power BI and Streamlit apps that replace ad-hoc reporting
+Stack
+
+Python · SQL · LangChain · FAISS · XGBoost · PyTorch · AWS · Snowflake · Airflow · Power BI · FastAPI · Docker · MLflow
+
+Open to AI/ML, Data Science, and Data Engineering roles.
